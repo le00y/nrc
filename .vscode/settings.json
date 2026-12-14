@@ -1,0 +1,13 @@
+{
+    "python.languageServer": "Pylance",
+    "ty.disableLanguageServices": true,
+    "[python]": {
+        "editor.formatOnSaveMode": "file",
+        "editor.formatOnType": false,
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.codeActionsOnSave": {
+            "source.fixAll.ruff": "explicit",
+            "source.organizeImports.ruff": "explicit"
+        }
+    }
+}
