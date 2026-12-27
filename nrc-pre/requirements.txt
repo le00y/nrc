@@ -1,0 +1,7 @@
+# PyTorch 单独按目标 GPU 选择索引，见 00-start/README.md。
+numpy>=1.26
+matplotlib>=3.8
+pillow>=10
+scikit-learn>=1.4
+warp-lang>=1.9
+OpenEXR>=3.3

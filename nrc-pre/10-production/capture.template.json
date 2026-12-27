@@ -1,0 +1,21 @@
+{
+  "scene": "Bistro",
+  "camera": "0",
+  "width": 1920,
+  "height": 1080,
+  "spp": 1,
+  "reference_spp": 4096,
+  "linear_rgb": false,
+  "note": "填写具体显卡、驱动、提交、灯光、采样、去噪、曝光与计时边界。核对线性单位后将 linear_rgb 改为 true。",
+  "methods": {
+    "Full": {"timings": "full.csv", "column": "total_ms", "warmup": 100},
+    "RTXGI NRC": {"timings": "nrc.csv", "column": "total_ms", "warmup": 100},
+    "RTXGI SHaRC": {"timings": "sharc.csv", "column": "total_ms", "warmup": 100}
+  },
+  "frames": [
+    {
+      "id": 159, "reference": "reference.exr",
+      "images": {"Full": "full-159.exr", "RTXGI NRC": "nrc-159.exr", "RTXGI SHaRC": "sharc-159.exr"}
+    }
+  ]
+}

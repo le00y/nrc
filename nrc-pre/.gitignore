@@ -1,0 +1,15 @@
+# 可重建的运行产物和本机编译环境
+/.venv/
+/out/
+/build/
+/.cache/
+__pycache__/
+
+# 这些上游资料在本机供阅读。保留固定版本、恢复脚本和校验信息。
+/sources/NRC/
+/sources/RTXGI/
+/sources/RTXNS/
+/sources/SHARC/
+/sources/instant-ngp/
+/sources/optix-dev/
+/sources/noise2noise/

@@ -1,0 +1,5 @@
+# 保持原始字节，便于在 Windows 上校验 Git 对象。
+/sources/*/** -text
+*.exr binary
+*.npz binary
+*.png binary

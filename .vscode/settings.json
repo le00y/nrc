@@ -1,5 +1,7 @@
 {
-    "editor.rulers": [90],
+    "editor.rulers": [
+        90
+    ],
     "python.languageServer": "Pylance",
     "ty.disableLanguageServices": true,
     "[python]": {
@@ -10,5 +12,8 @@
             "source.fixAll.ruff": "explicit",
             "source.organizeImports.ruff": "explicit"
         }
+    },
+    "workbench.editorAssociations": {
+        "*.md": "vscode.markdown.editor"
     }
 }

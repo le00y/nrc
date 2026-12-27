@@ -1,0 +1,28 @@
+{
+  "scene": "Cornell / CUDA 教学样例",
+  "camera": "固定像素中心，灯在第 100 帧移动",
+  "width": 96,
+  "height": 96,
+  "spp": 1,
+  "reference_spp": 4096,
+  "linear_rgb": true,
+  "note": "本机运行阶段 9 的 96 方图。两组计时都使用 CUDA 事件，跳过前五帧。此处没有 RTXGI SDK 测量。",
+  "methods": {
+    "Full": {"timings": "example/frames.csv", "column": "full_ms", "warmup": 5},
+    "NRC-triangle-jit": {"timings": "example/frames.csv", "column": "total_ms", "warmup": 5}
+  },
+  "frames": [
+    {
+      "id": 99, "reference": "example/ref-before.exr",
+      "images": {"Full": "example/099-full.exr", "NRC-triangle-jit": "example/099-nrc.exr"}
+    },
+    {
+      "id": 100, "reference": "example/ref-after.exr",
+      "images": {"Full": "example/100-full.exr", "NRC-triangle-jit": "example/100-nrc.exr"}
+    },
+    {
+      "id": 159, "reference": "example/ref-after.exr",
+      "images": {"Full": "example/159-full.exr", "NRC-triangle-jit": "example/159-nrc.exr"}
+    }
+  ]
+}
